@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "version": 1796372673,
+  "created": 1796372673,
+  "expires": 1796977473,
+  "key_id": "prod-2026-a",
+  "domains": 105710,
+  "sha256": "3e489ef9618b7ccc4a0cb61e184c0e97e8baec961be1e009c2499193a197e0f1",
+  "sources": [
+    {
+      "name": "cert-polska",
+      "status": "used",
+      "entries": 127121,
+      "baseline": 127121,
+      "peak": 127643
+    }
+  ],
+  "revoked_keys": []
+}
